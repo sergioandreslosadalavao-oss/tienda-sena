@@ -1,4 +1,4 @@
-# Crimson Store — Tienda SENA personalizada (Ruta B)
+# Crimson Store — Tienda SENA personalizada
 
 Aplicación de ejemplo del curso **Despliegue de Aplicaciones y Servicios en Contenedores Docker** (SENA · CIES · Ficha 3663942). La tienda está personalizada con el nombre de Sergio Losada y cinco productos propios del Huila. Se despliega con Docker Compose en cuatro servicios: `web` (React + Vite servido por Nginx), `api` (Node.js + Express), `db` (MySQL 8.4) y `adminer` (cliente web de la base de datos).
 
